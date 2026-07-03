@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nur_FromX</title>
+  <!-- Font Awesome for real social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@400;500&display=swap');
 
@@ -125,6 +127,8 @@ body{
   font-size:1rem;transition:transform .2s,box-shadow .2s,background .2s;
   text-decoration:none;
 }
+.social-icon i{font-size:18px;color:var(--text);}
+.link-icon i{font-size:18px;color:var(--text);}
 .social-icon:hover{
   transform:translateY(-3px) scale(1.12);
   background:var(--glass-hover);
@@ -214,21 +218,21 @@ body{
   <p class="bio">Frontend developer · CS student at FUT Minna · Building cool things for the web 🛠️</p>
 
   <div class="socials">
-    <a class="social-icon" href="https://x.com/Nur_fromX" target="_blank" title="X / Twitter">𝕏</a>
-    <a class="social-icon" href="https://www.instagram.com/nur_ndatsu/" target="_blank" title="Instagram">📸</a>
-    <a class="social-icon" href="https://github.com/Themuslimcoder01" target="_blank" title="GitHub">🐙</a>
-    <a class="social-icon" href="https://wa.me/qr/SOSWP6KP5NWPL1" target="_blank" title="WhatsApp">💬</a>
-    <a class="social-icon" href="https://youtube.com/@nur_fromx" target="_blank" title="YouTube">▶️</a>
-    <a class="social-icon" href="https://www.tiktok.com/@nur_fr0mx" target="_blank" title="TikTok">🎵</a>
-    <a class="social-icon" href="https://www.snapchat.com/add/nur_fromx" target="_blank" title="Snapchat">👻</a>
-    <a class="social-icon" href="https://www.linkedin.com/in/usman-ndatsu-b1a8a2417" target="_blank" title="LinkedIn">💼</a>
-    <a class="social-icon" href="mailto:sooltanndatsu@gmail.com" title="Email">✉️</a>
+    <a class="social-icon ic-x" href="https://x.com/Nur_fromX" target="_blank" title="X / Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+    <a class="social-icon ic-ig" href="https://www.instagram.com/nur_ndatsu/" target="_blank" title="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+    <a class="social-icon ic-gh" href="https://github.com/Themuslimcoder01" target="_blank" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+    <a class="social-icon ic-wa" href="https://wa.me/qr/SOSWP6KP5NWPL1" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+    <a class="social-icon ic-yt" href="https://youtube.com/@nur_fromx" target="_blank" title="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+    <a class="social-icon ic-tt" href="https://www.tiktok.com/@nur_fr0mx" target="_blank" title="TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+    <a class="social-icon ic-sc" href="https://www.snapchat.com/add/nur_fromx" target="_blank" title="Snapchat"><i class="fab fa-snapchat" aria-hidden="true"></i></a>
+    <a class="social-icon ic-li" href="https://www.linkedin.com/in/usman-ndatsu-b1a8a2417" target="_blank" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+    <a class="social-icon ic-mail" href="mailto:sooltanndatsu@gmail.com" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
   </div>
 
   <div class="links">
 
     <a class="link-btn" href="https://themuslimcoder01.github.io/My-portfolio/" target="_blank">
-      <div class="link-icon ic-web">🌐</div>
+      <div class="link-icon ic-web"><i class="fas fa-globe" aria-hidden="true"></i></div>
       <div class="link-meta">
         <span class="ltitle">Portfolio</span>
         <span class="lsub">See my frontend work</span>
@@ -237,7 +241,7 @@ body{
     </a>
 
     <a class="link-btn" href="https://www.instagram.com/nur_ndatsu/" target="_blank">
-      <div class="link-icon ic-ig">📷</div>
+      <div class="link-icon ic-ig"><i class="fab fa-instagram" aria-hidden="true"></i></div>
       <div class="link-meta">
         <span class="ltitle">Instagram</span>
         <span class="lsub">@nur_ndatsu</span>
@@ -246,7 +250,7 @@ body{
     </a>
 
     <a class="link-btn" href="https://x.com/Nur_fromX" target="_blank">
-      <div class="link-icon ic-x">𝕏</div>
+      <div class="link-icon ic-x"><i class="fab fa-twitter" aria-hidden="true"></i></div>
       <div class="link-meta">
         <span class="ltitle">X / Twitter</span>
         <span class="lsub">@Nur_FromX — thoughts & updates</span>
@@ -255,7 +259,7 @@ body{
     </a>
 
     <a class="link-btn" href="https://youtube.com/@nur_fromx" target="_blank">
-      <div class="link-icon ic-yt">▶️</div>
+      <div class="link-icon ic-yt"><i class="fab fa-youtube" aria-hidden="true"></i></div>
       <div class="link-meta">
         <span class="ltitle">YouTube</span>
         <span class="lsub">@nur_fromx</span>
@@ -264,7 +268,7 @@ body{
     </a>
 
     <a class="link-btn" href="https://www.tiktok.com/@nur_fr0mx" target="_blank">
-      <div class="link-icon ic-tt">🎵</div>
+      <div class="link-icon ic-tt"><i class="fab fa-tiktok" aria-hidden="true"></i></div>
       <div class="link-meta">
         <span class="ltitle">TikTok</span>
         <span class="lsub">@nur_fr0mx</span>
@@ -273,7 +277,7 @@ body{
     </a>
 
     <a class="link-btn" href="https://www.snapchat.com/add/nur_fromx" target="_blank">
-      <div class="link-icon ic-sc">👻</div>
+      <div class="link-icon ic-sc"><i class="fab fa-snapchat" aria-hidden="true"></i></div>
       <div class="link-meta">
         <span class="ltitle">Snapchat</span>
         <span class="lsub">nur_fromx</span>
@@ -282,7 +286,7 @@ body{
     </a>
 
     <a class="link-btn" href="https://wa.me/qr/SOSWP6KP5NWPL1" target="_blank">
-      <div class="link-icon ic-wa">💬</div>
+      <div class="link-icon ic-wa"><i class="fab fa-whatsapp" aria-hidden="true"></i></div>
       <div class="link-meta">
         <span class="ltitle">WhatsApp</span>
         <span class="lsub">Chat with me directly</span>
@@ -291,7 +295,7 @@ body{
     </a>
 
     <a class="link-btn" href="https://www.linkedin.com/in/usman-ndatsu-b1a8a2417" target="_blank">
-      <div class="link-icon ic-li">💼</div>
+      <div class="link-icon ic-li"><i class="fab fa-linkedin" aria-hidden="true"></i></div>
       <div class="link-meta">
         <span class="ltitle">LinkedIn</span>
         <span class="lsub">Usman Ibrahim Ndatsu</span>
@@ -300,7 +304,7 @@ body{
     </a>
 
     <a class="link-btn" href="https://github.com/Themuslimcoder01" target="_blank">
-      <div class="link-icon ic-gh">🐙</div>
+      <div class="link-icon ic-gh"><i class="fab fa-github" aria-hidden="true"></i></div>
       <div class="link-meta">
         <span class="ltitle">GitHub</span>
         <span class="lsub">Themuslimcoder01</span>
@@ -309,7 +313,7 @@ body{
     </a>
 
     <a class="link-btn" href="mailto:sooltanndatsu@gmail.com">
-      <div class="link-icon ic-mail">✉️</div>
+      <div class="link-icon ic-mail"><i class="fas fa-envelope" aria-hidden="true"></i></div>
       <div class="link-meta">
         <span class="ltitle">Email Me</span>
         <span class="lsub">sooltanndatsu@gmail.com</span>
